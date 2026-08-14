@@ -29,7 +29,7 @@ public class StreamClientWS {
 //        Robot robot = new Robot();
 //        Rectangle screenRect = new Rectangle(Toolkit.getDefaultToolkit().getScreenSize());
 
-        WebSocketClient wsClient = new WebSocketClient(new URI("ws://localhost:8081/ws")) {
+        WebSocketClient wsClient = new WebSocketClient(new URI("ws://34.123.111.219:7707/ws")) {
 
             @Override
             public void onOpen(ServerHandshake handshake) {
